@@ -151,6 +151,11 @@ root SSH access to a TV that has the wheel plugged in can add one like this:
   wheel's real button icons in Forza Horizon 6 instead of numbers; the G923 profile and icons
   used here were made for it ([G923 branch](https://github.com/arcataroger/fh6-button-icons-fix/tree/feat/steam-startup-fix-and-g923)).
 
+- [Remote Remapper](https://github.com/arcataroger/webos-remote-remapper) and
+  [Voice Search](https://github.com/arcataroger/webos-voice-search): the same author's other apps
+  for rooted LG TVs (remap the Magic Remote's buttons; a push-to-talk voice assistant), installed
+  the same way from their own Homebrew repositories.
+
 ## Credits and license
 
 MIT (see [LICENSE](LICENSE)). The G923 button icons in `app/glyphs/` come from the G923 profile

@@ -1,0 +1,7 @@
+{
+  "name": "io.github.arcataroger.wheelforwarder.service",
+  "version": "0.5.0",
+  "description": "Wheel Forwarder service",
+  "main": "service.js",
+  "license": "MIT"
+}

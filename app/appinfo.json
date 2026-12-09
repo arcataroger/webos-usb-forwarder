@@ -1,0 +1,13 @@
+{
+  "id": "io.github.arcataroger.wheelforwarder",
+  "version": "0.5.0",
+  "vendor": "local",
+  "type": "web",
+  "main": "index.html",
+  "title": "Wheel Forwarder",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "visible": true,
+  "disableBackHistoryAPI": true,
+  "resolution": "1920x1080"
+}

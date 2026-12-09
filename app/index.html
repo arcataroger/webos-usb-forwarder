@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wheel Forwarder</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <h1>Wheel Forwarder</h1>
+  <div id="pill" class="pill">…</div>
+</header>
+
+<main id="home">
+  <section class="col">
+    <ul id="rows"></ul>
+    
+  </section>
+  <section class="col side">
+    <div class="card">
+      <h2>Status</h2>
+      <dl id="facts"></dl>
+    </div>
+    <div class="card">
+      <h2>Log</h2>
+      <pre id="log"></pre>
+    </div>
+    <p class="note">USB/IP has no password of its own, so access is by address: only the devices
+      listed here can attach the wheel. Anyone else is refused, and shows up above so you can
+      allow them with one press.</p>
+
+  </section>
+</main>
+
+<main id="test" hidden>
+  <section class="col">
+    <div class="card wheelcard">
+      <svg id="wheel" viewBox="-110 -110 220 220" aria-hidden="true">
+        <circle r="96" fill="none" stroke="currentColor" stroke-width="14"/>
+        <circle r="22" fill="currentColor"/>
+        <path d="M-90 8 L-22 8 L-22 -8 L-90 -8 Z M90 8 L22 8 L22 -8 L90 -8 Z M-8 22 L8 22 L8 92 L-8 92 Z" fill="currentColor"/>
+        <rect x="-5" y="-110" width="10" height="20" rx="3" class="mark"/>
+      </svg>
+      <div><div id="angle" class="angle">—</div><p id="teststate" class="small"></p></div>
+    </div>
+    <div class="card">
+      <h2>Pedals</h2>
+      <div id="pedals"></div>
+    </div>
+  </section>
+  <section class="col side">
+    <div class="card">
+      <h2>Buttons</h2>
+      <div id="buttons"></div>
+      <div id="hat" class="hat"></div>
+    </div>
+    <div class="card">
+      <h2>Force feedback</h2>
+      <ul id="ffrows"></ul>
+      <p id="ffnote" class="small"></p>
+    </div>
+  </section>
+</main>
+
+<main id="race" hidden>
+  <canvas id="track" width="960" height="540"></canvas>
+  <p id="racestate"></p>
+</main>
+
+<script src="game.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -43,6 +43,9 @@ const description = `
 <p>Plug a racing wheel into your LG TV and play with it on your PC. Wheel Forwarder shares a USB
 device plugged into the TV with a PC on the same network over USB/IP, so the PC's own drivers
 work: force feedback, pedals and all.</p>
+<p>Made for game streaming: stream from the PC to the TV with Moonlight (and Sunshine or Apollo
+on the PC), plug the wheel into the TV, and its input goes to the PC while the game's force
+feedback comes back. Tested end to end with Forza Horizon 6.</p>
 <p><b>Tested with one wheel only:</b> a Logitech G923 for Xbox, on an LG OLED65G5 (webOS 11.2) and a
 Windows PC with usbip-win2. Other USB devices that use control, interrupt or bulk transfers should
 forward too, untested; webcams and USB audio are not supported.</p>

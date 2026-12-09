@@ -182,3 +182,8 @@ or bulk (game controllers, wheels, pedals, keyboards, most HID and serial gadget
 - The `github-pages` environment only allowed the default branch; a tag-triggered workflow
   needed a `v*` tag deployment policy.
 
+### F11. End to end with game streaming (2026-12-08)
+- The intended setup works: Forza Horizon 6 streamed from the PC to the TV (Moonlight on the
+  TV, Sunshine/Apollo on the PC), the G923 plugged into the TV and forwarded to the PC, with
+  steering, pedals and force feedback working in the game (the user's test).
+

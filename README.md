@@ -5,10 +5,18 @@ device plugged into a rooted LG webOS TV with a PC on the same network, over the
 USB/IP protocol. The PC sees it as if it were plugged in directly, so its own drivers work:
 G HUB, force feedback, pedals, everything.
 
+**It's made for game streaming.** Stream games from the PC to the TV with
+[Moonlight](https://moonlight-stream.org/) on the TV and [Sunshine](https://app.lizardbyte.dev/Sunshine/)
+or [Apollo](https://github.com/ClassicOldSong/Apollo) on the PC, and plug the wheel into the TV:
+its steering, pedals and buttons go to the PC, and the game's force feedback comes back to the
+wheel. Moonlight alone can't do that: it only passes on standard gamepads, so a wheel loses its
+proper axes, pedals and force feedback. Tested end to end with Forza Horizon 6.
+
 ![The app's home screen](docs/images/home.jpg)
 
 > **Tested with one wheel only:** a Logitech G923 for Xbox (in PC mode) on an LG OLED65G5
-> (webOS 11.2), with a Windows 11 PC running usbip-win2. Forwarding should also work with other
+> (webOS 11.2), with a Windows 11 PC running usbip-win2, playing Forza Horizon 6 streamed to the
+> TV. Forwarding should also work with other
 > USB devices that use control, interrupt or bulk transfers (other wheels and pedals, gamepads,
 > keyboards, most HID devices), but none has been tested. Isochronous devices (webcams, USB
 > audio) are not supported. The app's wheel test and test race only know the G923 so far; see

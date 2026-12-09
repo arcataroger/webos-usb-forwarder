@@ -10,7 +10,9 @@ G HUB, force feedback, pedals, everything.
 or [Apollo](https://github.com/ClassicOldSong/Apollo) on the PC, and plug the wheel into the TV:
 its steering, pedals and buttons go to the PC, and the game's force feedback comes back to the
 wheel. Moonlight alone can't do that: it only passes on standard gamepads, so a wheel loses its
-proper axes, pedals and force feedback. Tested end to end with Forza Horizon 6.
+proper axes, pedals and force feedback. Tested end to end with Forza Horizon 6 (with
+[fh6-button-icons-fix](https://github.com/arcataroger/fh6-button-icons-fix) to show the wheel's
+real button icons in the game). See [Related projects](#related-projects).
 
 ![The app's home screen](docs/images/home.jpg)
 
@@ -134,6 +136,20 @@ root SSH access to a TV that has the wheel plugged in can add one like this:
   GitHub Pages.
 - Testing from Linux/WSL: `tools/attach-linux.py` attaches through the kernel's vhci-hcd without
   the usbip tools; `tools/gip-probe.py` talks to an Xbox-mode device.
+
+## Related projects
+
+- [Moonlight](https://moonlight-stream.org/): the game-streaming client, with an
+  [LG webOS version](https://github.com/mariotaku/moonlight-tv) that runs on the TV.
+- [Sunshine](https://app.lizardbyte.dev/Sunshine/) or [Apollo](https://github.com/ClassicOldSong/Apollo)
+  (a Sunshine fork): the streaming host on the PC.
+- [usbip-win2](https://github.com/vadimgrn/usbip-win2): the Windows USB/IP client that attaches
+  the forwarded wheel.
+- [webOS Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel): installs and
+  updates the app, and gives its service root.
+- [fh6-button-icons-fix](https://github.com/marinsgabriel1997/fh6-button-icons-fix): shows a
+  wheel's real button icons in Forza Horizon 6 instead of numbers; the G923 profile and icons
+  used here were made for it ([G923 branch](https://github.com/arcataroger/fh6-button-icons-fix/tree/feat/steam-startup-fix-and-g923)).
 
 ## Credits and license
 
